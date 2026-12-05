@@ -1,0 +1,14 @@
+{
+  "schema": "jamf-fleet-report/1",
+  "generated_at": "2026-12-01T14:00:00+00:00",
+  "target_os": "18.2",
+  "total_devices": 1000,
+  "os_versions": {"18.2": 640, "18.1": 210, "17.7.2": 110, "16.7.10": 40},
+  "behind_target": {"count": 360, "percent": 36.0, "by_version": {"18.1": 210, "17.7.2": 110, "16.7.10": 40}},
+  "apps": [
+    {"bundle_id": "com.example.clinicalapp", "name": "ClinicalApp", "installed": 990, "not_installed": 10,
+     "versions": {"10.2": 700, "10.1": 290}, "latest_seen": "10.2", "outdated": 290},
+    {"bundle_id": "com.example.messagingapp", "name": "MessagingApp", "installed": 950, "not_installed": 50,
+     "versions": {"5.4": 950}, "latest_seen": "5.4", "outdated": 0}
+  ]
+}
